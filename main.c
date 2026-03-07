@@ -25,7 +25,7 @@ void loop(void)
         case SDL_WINDOWEVENT:
           if (event.window.event == SDL_WINDOWEVENT_SIZE_CHANGED)
           {
-            SDL_GetWindowSize(window, &toolbarRect.w, NULL);
+            toolbarRect.w = event.window.data1;
           }
           break;
         default:
